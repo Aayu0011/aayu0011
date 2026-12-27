@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1b1025">
+<title>For Bubu ♡ A Little World Made for You</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--pink:#ff9fca;--rose:#ff6fae;--cream:#fff1f5;--ink:#271629;--glass:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#160f20;color:#fff4fa;font-family:'DM Sans',sans-serif;overflow-x:hidden}button{font:inherit;cursor:pointer}.bg{position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 18% 15%,#653052 0,transparent 38%),radial-gradient(ellipse at 85% 70%,#3b285e 0,transparent 40%),linear-gradient(145deg,#160f20,#28172d 55%,#171024)}.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.28'/%3E%3C/svg%3E")}.glow{position:fixed;width:320px;height:320px;border-radius:50%;filter:blur(85px);opacity:.16;z-index:-2;background:#ff70b1;top:18%;left:-140px}.glow.g2{background:#a58bff;left:auto;right:-160px;top:65%}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:17px clamp(18px,5vw,70px);background:linear-gradient(#160f20dd,transparent);backdrop-filter:blur(8px)}.brand{font-family:'Playfair Display',serif;letter-spacing:.04em;color:#ffd2e5}.brand span{color:#ff8cbd}nav a{color:#f9dce9;text-decoration:none;font-size:.78rem;margin-left:20px;opacity:.8}nav a:hover{opacity:1;color:#ff9fca}
+section{padding:100px 22px;max-width:1080px;margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding-top:110px;position:relative}.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.68rem;color:#ffc3dd}.hero h1{font:600 clamp(4rem,13vw,9rem)/.95 'Playfair Display',serif;margin:22px 0 15px;background:linear-gradient(120deg,#fff7fb,#ffb6d5 48%,#d6c1ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 12px 50px #ff8cbd22}.hero .sub{font:italic clamp(1.1rem,3vw,1.6rem) 'Playfair Display',serif;color:#f7d9e8}.hero p{max-width:520px;margin:20px auto;color:#d8c4d4;line-height:1.8;font-size:.95rem}.pill{border:1px solid #ffb5d4;background:linear-gradient(120deg,#ff8dbb,#c18bda);color:#29152b;padding:14px 24px;border-radius:99px;font-weight:700;box-shadow:0 8px 30px #ff75ad33;transition:.25s}.pill:hover{transform:translateY(-3px);box-shadow:0 12px 35px #ff75ad66}.scroll{position:absolute;bottom:28px;color:#d9b8cd;font-size:.7rem;letter-spacing:.2em}.scroll b{display:block;font-size:1.2rem;margin-top:7px;animation:bob 1.5s infinite}@keyframes bob{50%{transform:translateY(7px)}}
+h2{font:600 clamp(2.2rem,6vw,3.8rem)/1.1 'Playfair Display',serif;text-align:center;margin:12px 0 18px;color:#ffe4f0}h2 em{color:#ff9fc8} .kicker{text-align:center;text-transform:uppercase;letter-spacing:.23em;font-size:.65rem;color:#e8a9ca}.lead{text-align:center;color:#d9c5d7;line-height:1.8;max-width:620px;margin:0 auto 35px}
+.card{background:linear-gradient(145deg,#ffffff12,#ffffff06);border:1px solid #ffffff20;border-radius:26px;box-shadow:0 20px 70px #0002;backdrop-filter:blur(15px)}
+.letter-wrap{max-width:760px;margin:auto;padding:clamp(22px,5vw,48px);position:relative;overflow:hidden}.letter-wrap:before{content:'♡';position:absolute;right:22px;top:8px;font:7rem 'Playfair Display';color:#ff9fca12}.letter-top{display:flex;align-items:center;gap:12px;color:#ffc2db;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}.seal{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#ff9fc822;border:1px solid #ff9fc866;font-size:1.3rem}.letter{font:1.08rem/2 'Playfair Display',serif;color:#f9e8f1;white-space:pre-line;margin-top:24px}.signature{font:italic 1.5rem 'Playfair Display';color:#ffb5d3;text-align:right;margin-top:22px}
+.cake-area{text-align:center;padding:35px 15px}.cake{font-size:clamp(6rem,18vw,10rem);filter:drop-shadow(0 15px 30px #ff6da955);animation:float 3s ease-in-out infinite}.flames{font-size:2rem;letter-spacing:13px;margin-bottom:-5px;animation:flicker .7s infinite alternate}.cake-note{color:#e2c9dc;line-height:1.7}.cake.off .flames{visibility:hidden}@keyframes float{50%{transform:translateY(-10px) rotate(1deg)}}@keyframes flicker{to{opacity:.55;transform:scale(.9)}}
+.memories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px auto 0;max-width:900px}.memory{aspect-ratio:2/3;min-height:0;border:1px solid #ffb6d477;border-radius:22px;background:#ffffff08;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:14px;color:#e9c9dc;line-height:1.6;position:relative;overflow:hidden;box-shadow:0 12px 32px #0004}.memory:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#170e20b8);pointer-events:none}.memory img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:center 30%;transition:transform .55s ease}.memory:hover img{transform:scale(1.045)}.memory span{z-index:1;position:relative;background:#211326b8;border:1px solid #ffffff22;padding:9px 13px;border-radius:12px;backdrop-filter:blur(8px);font-size:.82rem}.memory input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:2}.memory small{display:block;font-size:.7rem;color:#ffc3dc}.mem-hint{text-align:center;color:#bfa9bc;font-size:.78rem;margin-top:13px}
+.proposal{max-width:760px;margin:auto;padding:clamp(25px,5vw,50px);text-align:center;position:relative}.proposal .bigheart{font-size:3.5rem;animation:beat 1.3s infinite}.proposal p{color:#e4d0df;line-height:1.9}.proposal .soft{font-size:.82rem;color:#c9b3c5;margin-top:20px}@keyframes beat{50%{transform:scale(1.14)}}
+.final{text-align:center;padding-bottom:120px}.final h2{font-size:clamp(2.5rem,8vw,5rem)}.final p{color:#dfc9dc;line-height:1.8}.tiny{font-size:.75rem;color:#bda7bd}.music{position:fixed;right:18px;bottom:18px;z-index:20;border:1px solid #ffc0d9;background:#2a1931dd;color:#ffe4ef;border-radius:50px;padding:11px 16px;box-shadow:0 8px 25px #0004}.music span{margin-right:7px}.floaty{position:fixed;z-index:0;pointer-events:none;animation:rise linear forwards;opacity:0;color:#ff9fc8}@keyframes rise{0%{transform:translateY(20px) rotate(0);opacity:0}15%{opacity:.7}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .8s,transform .8s}.reveal.show{opacity:1;transform:none}
+@media(max-width:650px){nav{padding:14px 18px}nav a{margin-left:10px;font-size:.68rem}.memories{grid-template-columns:1fr 1fr}.memory{aspect-ratio:2/3;min-height:0}section{padding:78px 18px}.hero{padding-top:100px}.letter{font-size:1rem}}
+@media(max-width:390px){nav a:nth-child(2){display:none}.memories{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div id="lockScreen" style="position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(ellipse at 20% 20%,#653052,transparent 45%),linear-gradient(145deg,#160f20,#28172d);">
+ <div style="width:min(100%,430px);padding:34px 26px;text-align:center;border:1px solid #ffffff2b;border-radius:28px;background:#ffffff12;backdrop-filter:blur(18px);box-shadow:0 25px 80px #0006;">
+  <div style="font-size:3rem;margin-bottom:10px">🔐💗</div>
+  <div style="font:italic 1rem 'Playfair Display',serif;color:#ffc3dd;letter-spacing:.08em">A little surprise is waiting…</div>
+  <h1 style="font:600 2.3rem 'Playfair Display',serif;color:#ffe4f0;margin:12px 0">For Bubu ♡</h1>
+  <p style="color:#e0c9db;line-height:1.7;font-size:.9rem">Ye chhota sa surprise sirf tumhare liye hai. Password enter karo, Bubu. ✨</p>
+  <div id="passwordForm" style="margin-top:24px">
+   <input id="passwordInput" type="password" autocomplete="off" placeholder="Enter your secret password" aria-label="Secret password" style="width:100%;padding:15px 17px;border-radius:14px;border:1px solid #ffb6d477;background:#1c1225;color:#fff;font:inherit;outline:none;text-align:center;letter-spacing:.08em">
+   <button type="button" id="unlockButton" class="pill" style="width:100%;margin-top:14px">Unlock my surprise ♡</button>
+   <p id="passwordError" style="min-height:22px;color:#ff9fbd;font-size:.8rem;margin:13px 0 0"></p>
+  </div>
+  <div style="font-size:.7rem;color:#bda7bd;margin-top:12px">Made with love, just for you 🌷</div>
+ </div>
+</div>
+
+<div class="bg"></div><div class="grain"></div><div class="glow"></div><div class="glow g2"></div>
+<nav><div class="brand">a little <span>♡</span> for Bubu</div><div><a href="#letter">Letter</a><a href="#memories">Memories</a><a href="#feelings">A little note</a></div></nav>
+<main>
+<section class="hero">
+ <div>
+  <div class="eyebrow">a tiny universe, made with love</div>
+  <h1>Hey, Bubu<span style="color:#ff9fc8">♡</span></h1>
+  <div class="sub">Today, the stars have a favourite reason to shine.</div>
+  <p>Kuch log bina kuch special kiye hi normal se din ko bhi beautiful bana dete hain… aur tum unhi mein se ho, Bubu. Ye chhoti si website sirf tumhare liye hai, Hasi.</p>
+  <button class="pill" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your little surprise ✨</button>
+ </div><div class="scroll">SCROLL INTO YOUR SURPRISE<b>↓</b></div>
+</section>
+<section id="letter" class="reveal">
+ <div class="kicker">a letter, just for you</div><h2>Dear <em>Bubu</em>…</h2>
+ <p class="lead">Dil ki kuch baatein… simple si, genuine si, sirf tumhare liye.</p>
+ <div class="card letter-wrap">
+  <div class="letter-top"><div class="seal">💌</div><div>Open when you need a smile</div></div>
+  <div class="letter">Happy Birthday meri pyaari Bubu! ♡
+
+Sabse pehle toh ek big wala smile do, because aaj ka din tumhara hai!
+
+Pata hai, main shayad har baar words mein explain nahi kar pata, but I'm genuinely happy ki tum meri life mein ho. Tumhari chhoti-chhoti baatein, tumhari hasi, tumhara cute sa attitude aur tumhara hona… ye sab mere liye kaafi special hai.
+
+I wish tumhari life mein hamesha happiness rahe, tumhare saare dreams poore hon, aur tumhe har din smile karne ki koi na koi wajah milti rahe.
+
+Kabhi apni smile khona mat, Bubu. Tum haste hue bahut achhi lagti ho. Aur haan, aaj cake extra khana, because birthday calories don't count!
+
+Bas itna hi kehna hai — stay happy, stay cute, aur hamesha aisi hi rehna. You deserve all the love and happiness in the world. ♡</div>
+  <div class="signature">— Someone who calls you Bubu ♡</div>
+ </div>
+</section>
+<section class="reveal" id="cake">
+ <div class="kicker">make a birthday wish</div><h2>A cake for <em>you</em> 🎂</h2><p class="lead">Ab ek wish maango, Bubu… phir candles blow karne ke liye button dabao!</p>
+ <div class="card cake-area"><div class="cake" id="cakeEmoji"><div class="flames" id="flames">🕯️🕯️🕯️</div>🎂</div><p class="cake-note" id="cakeText">Aankhein band karo, ek cute si wish maango… universe sun raha hai, Bubu! ✨</p><button class="pill" id="blow">Blow the candles ✨</button></div>
+</section>
+<section class="reveal" id="memories">
+ <div class="kicker">little moments, big smiles</div><h2>Our tiny <em>memory lane</em></h2><p class="lead">Tumhari kuch favourite smiles aur moments — ek chhoti si memory lane, specially tumhare liye.</p>
+ <div class="memories">
+  <div class="memory"><img src="assets/photos/bubu-1.jpg" alt="Bubu photo 1"><span>♡ A little smile</span></div>
+  <div class="memory"><img src="assets/photos/bubu-2.jpg" alt="Bubu photo 2"><span>🌷 Pretty moments</span></div>
+  <div class="memory"><img src="assets/photos/bubu-3.jpg" alt="Bubu photo 3"><span>✨ That smile</span></div>
+  <div class="memory"><img src="assets/photos/bubu-4.jpg" alt="Bubu photo 4"><span>💗 Sweet memories</span></div>
+  <div class="memory"><img src="assets/photos/bubu-5.jpg" alt="Bubu photo 5"><span>🎀 Just Bubu</span></div>
+  <div class="memory"><img src="assets/photos/bubu-6.jpg" alt="Bubu photo 6"><span>♡ Forever lovely</span></div>
+ </div><div class="mem-hint">A few moments of you, saved in this little corner. ♡</div>
+</section>
+<section class="reveal" id="feelings">
+ <div class="kicker">one more thing, from my heart</div><h2>A little <em>honesty</em> ♡</h2>
+ <div class="card proposal">
+  <div class="bigheart">💗</div>
+  <p>Ek baat hai jo main tumse kehna chahta hoon… aur shayad tumhe already pata bhi hai. Jab maine tumhe apni feelings batayi thi, woh sab dil se kaha tha.</p>
+  <p>I don't know exactly what name to give these feelings, bas itna pata hai ki tum mere liye normal friend se thodi zyada special ho. Tumhari yaad random moments mein aa jaati hai, tumhari smile se mera mood achha ho jaata hai, and honestly, I love talking to you.</p>
+  <p>Lekin Bubu, main nahi chahta ki meri feelings ki wajah se tum par koi pressure aaye. Tumhe abhi answer dene ki zaroorat nahi hai. Apna time lo, jo bhi feel karti ho honestly karna. Tumhara jo bhi answer hoga, I'll respect it.</p>
+  <p class="soft">Aaj tumhara birthday hai, isliye aaj answer ki baat nahi. Aaj bas tumhari happiness celebrate karni hai. You are special, Bubu. Always remember that. ♡</p>
+ </div>
+</section>
+<section class="final reveal">
+ <div class="kicker">the last little wish</div><h2>Stay magical, <em>Bubu.</em></h2>
+ <p>Tumhari life khushiyon se bhari rahe, tum hamesha haste raho,<br>aur tumhare saare little-big dreams poore hon.</p>
+ <div style="font-size:2rem;margin:25px">🌷 ✨ 🎀 💗 ✨ 🌷</div>
+ <p class="tiny">Thoda sa pyaar, bahut saari feelings… specially tumhare liye, Hasi.</p>
+ <p class="tiny">Happy Birthday, Bubu! ♡</p>
+</section>
+</main>
+<button class="music" id="musicBtn" aria-label="Play background music"><span>♫</span> Play our music</button>
+<audio id="song" loop preload="auto"><source src="assets/song.mp3" type="audio/mpeg"></audio>
+<script>
+
+// Your current password is Jaduu. Change the text below if you want.
+const ACCESS_PASSWORD = "Jaduu";
+const passwordInput = document.getElementById('passwordInput');
+const passwordError = document.getElementById('passwordError');
+
+function unlockBubuWebsite() {
+  const entered = passwordInput.value.trim();
+  if (entered.toLowerCase() === ACCESS_PASSWORD.toLowerCase()) {
+    document.getElementById('lockScreen').style.display = 'none';
+    document.body.style.overflow = '';
+    passwordError.textContent = '';
+    // The password button/Enter press is a user gesture, so try starting music here.
+    const song = document.getElementById('song');
+    const musicBtn = document.getElementById('musicBtn');
+    song.play().then(() => {
+      musicBtn.innerHTML = '<span>Ⅱ</span> Pause music';
+      window.bubuMusicPlaying = true;
+    }).catch(() => {
+      // Some browsers may still block playback; the visible music button remains available.
+      musicBtn.innerHTML = '<span>♫</span> Tap to play music';
+    });
+  } else {
+    passwordError.textContent = 'Password match nahi hua, Bubu. Please try again. 💗';
+    passwordInput.value = '';
+    passwordInput.focus();
+  }
+}
+document.getElementById('unlockButton').addEventListener('click', unlockBubuWebsite);
+passwordInput.addEventListener('keydown', function(event) {
+  if (event.key === 'Enter') unlockBubuWebsite();
+});
+document.body.style.overflow = 'hidden';
+
+const emojis=['♡','♥','✧','🌸','✨','💗'];
+function floatOne(){const e=document.createElement('div');e.className='floaty';e.textContent=emojis[Math.floor(Math.random()*emojis.length)];e.style.left=Math.random()*100+'vw';e.style.bottom='-30px';e.style.fontSize=(12+Math.random()*20)+'px';e.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),14500)}
+setInterval(floatOne,650);
+const obs=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
+document.getElementById('blow').addEventListener('click',()=>{const c=document.getElementById('cakeEmoji');c.classList.add('off');document.getElementById('cakeText').textContent='Wish made. May this year bring you everything beautiful. 💫';document.getElementById('blow').textContent='Wish sent to the universe ✨';document.getElementById('blow').disabled=true;for(let i=0;i<24;i++)setTimeout(floatOne,i*55)});
+function addPhoto(input){if(!input.files||!input.files[0])return;const label=input.parentElement;let img=label.querySelector('img');if(!img){img=document.createElement('img');label.appendChild(img)}img.src=URL.createObjectURL(input.files[0]);label.querySelector('span').style.display='none'}
+const musicBtn=document.getElementById('musicBtn'),song=document.getElementById('song');let playing=false;
+song.addEventListener('play',()=>{playing=true;musicBtn.innerHTML='<span>Ⅱ</span> Pause music'});
+song.addEventListener('pause',()=>{playing=false;musicBtn.innerHTML='<span>♫</span> Play our music'});
+musicBtn.addEventListener('click',async()=>{try{if(!song.paused){song.pause()}else{await song.play()}}catch(e){musicBtn.textContent='Tap to play music'}});
+</script>
+</body>
+</html>
